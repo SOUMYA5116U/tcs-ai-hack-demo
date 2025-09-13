@@ -1,0 +1,9 @@
+streamlit → UI/dashboard
+
+pandas → data handling
+
+numpy → numerical operations
+
+plotly → interactive graphs
+
+reportlab → PDF generation

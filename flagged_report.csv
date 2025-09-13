@@ -1,0 +1,138 @@
+timestamp,report_id,user_id,user_email,status,error_code,attachment_size_kb,smtp_response,flags,why_flagged
+2025-09-01T10:15:00Z,R004,U009,userU009@masked.com,SUCCESS,,11827,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T10:25:00Z,R006,U007,userU007@masked.com,SUCCESS,,10326,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T10:35:00Z,R008,U003,userU003@masked.com,FAILURE,SMTP_TIMEOUT,3235,421 Timeout,['SMTP Timeout'],['Check SMTP config / network']
+2025-09-01T10:50:00Z,R011,U002,userU002@masked.com,FAILURE,BOUNCE,7171,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-01T10:55:00Z,R012,U020,userU020@masked.com,FAILURE,INVALID_EMAIL,5805,550 Invalid,['Invalid Email ID'],['Manual investigation required']
+2025-09-01T11:05:00Z,R014,U006,userU006@masked.com,FAILURE,INVALID_EMAIL,2458,550 Invalid,['Invalid Email ID'],['Manual investigation required']
+2025-09-01T11:10:00Z,R015,U012,userU012@masked.com,FAILURE,INVALID_EMAIL,3163,550 Invalid,['Invalid Email ID'],['Manual investigation required']
+2025-09-01T11:20:00Z,R017,U002,userU002@masked.com,FAILURE,INVALID_EMAIL,11015,550 Invalid,"['Invalid Email ID', 'Attachment too large']","['Manual investigation required', 'Compress or split report attachments']"
+2025-09-01T11:25:00Z,R018,U013,userU013@masked.com,FAILURE,SMTP_TIMEOUT,7475,421 Timeout,['SMTP Timeout'],['Check SMTP config / network']
+2025-09-01T11:45:00Z,R022,U002,userU002@masked.com,FAILURE,INVALID_EMAIL,11728,550 Invalid,"['Invalid Email ID', 'Attachment too large']","['Manual investigation required', 'Compress or split report attachments']"
+2025-09-01T11:50:00Z,R023,U002,userU002@masked.com,FAILURE,INVALID_EMAIL,4380,550 Invalid,['Invalid Email ID'],['Manual investigation required']
+2025-09-01T12:00:00Z,R025,U012,userU012@masked.com,SUCCESS,,11885,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T12:05:00Z,R026,U001,userU001@masked.com,FAILURE,SMTP_TIMEOUT,2801,421 Timeout,['SMTP Timeout'],['Check SMTP config / network']
+2025-09-01T12:10:00Z,R027,U002,userU002@masked.com,SUCCESS,,11983,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T12:15:00Z,R028,U016,userU016@masked.com,FAILURE,BOUNCE,7556,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-01T12:20:00Z,R029,U013,userU013@masked.com,FAILURE,INVALID_EMAIL,973,550 Invalid,['Invalid Email ID'],['Manual investigation required']
+2025-09-01T12:25:00Z,R030,U017,userU017@masked.com,FAILURE,BOUNCE,11652,554 Bounce,"['Bounce detected', 'Attachment too large']","['Mail rejected by server, confirm recipient domain', 'Compress or split report attachments']"
+2025-09-01T12:40:00Z,R033,U006,userU006@masked.com,FAILURE,BOUNCE,10379,554 Bounce,"['Bounce detected', 'Attachment too large']","['Mail rejected by server, confirm recipient domain', 'Compress or split report attachments']"
+2025-09-01T12:45:00Z,R034,U020,userU020@masked.com,SUCCESS,,12768,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T12:50:00Z,R035,U018,userU018@masked.com,FAILURE,BOUNCE,4940,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-01T13:15:00Z,R040,U009,userU009@masked.com,FAILURE,BOUNCE,8953,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-01T13:25:00Z,R042,U013,userU013@masked.com,FAILURE,INVALID_EMAIL,3827,550 Invalid,['Invalid Email ID'],['Manual investigation required']
+2025-09-01T13:35:00Z,R044,U017,userU017@masked.com,FAILURE,BOUNCE,13813,554 Bounce,"['Bounce detected', 'Attachment too large']","['Mail rejected by server, confirm recipient domain', 'Compress or split report attachments']"
+2025-09-01T13:40:00Z,R045,U010,userU010@masked.com,SUCCESS,,12489,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T13:45:00Z,R046,U013,userU013@masked.com,FAILURE,BOUNCE,7220,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-01T13:50:00Z,R047,U017,userU017@masked.com,SUCCESS,,12189,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T13:55:00Z,R048,U013,userU013@masked.com,FAILURE,SMTP_TIMEOUT,2340,421 Timeout,['SMTP Timeout'],['Check SMTP config / network']
+2025-09-01T14:00:00Z,R049,U001,userU001@masked.com,FAILURE,SMTP_TIMEOUT,4769,421 Timeout,['SMTP Timeout'],['Check SMTP config / network']
+2025-09-01T14:05:00Z,R050,U013,userU013@masked.com,FAILURE,BOUNCE,13181,554 Bounce,"['Bounce detected', 'Attachment too large']","['Mail rejected by server, confirm recipient domain', 'Compress or split report attachments']"
+2025-09-01T14:15:00Z,R052,U020,userU020@masked.com,FAILURE,BOUNCE,5370,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-01T14:20:00Z,R053,U019,userU019@masked.com,FAILURE,SMTP_TIMEOUT,2823,421 Timeout,['SMTP Timeout'],['Check SMTP config / network']
+2025-09-01T14:25:00Z,R054,U012,userU012@masked.com,FAILURE,BOUNCE,643,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-01T14:30:00Z,R055,U016,userU016@masked.com,FAILURE,BOUNCE,11912,554 Bounce,"['Bounce detected', 'Attachment too large']","['Mail rejected by server, confirm recipient domain', 'Compress or split report attachments']"
+2025-09-01T14:35:00Z,R056,U009,userU009@masked.com,SUCCESS,,11514,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T14:40:00Z,R057,U012,userU012@masked.com,FAILURE,BOUNCE,12989,554 Bounce,"['Bounce detected', 'Attachment too large']","['Mail rejected by server, confirm recipient domain', 'Compress or split report attachments']"
+2025-09-01T14:45:00Z,R058,U002,userU002@masked.com,FAILURE,SMTP_TIMEOUT,3552,421 Timeout,['SMTP Timeout'],['Check SMTP config / network']
+2025-09-01T14:50:00Z,R059,U009,userU009@masked.com,FAILURE,INVALID_EMAIL,5054,550 Invalid,['Invalid Email ID'],['Manual investigation required']
+2025-09-01T15:00:00Z,R061,U016,userU016@masked.com,FAILURE,BOUNCE,10298,554 Bounce,"['Bounce detected', 'Attachment too large']","['Mail rejected by server, confirm recipient domain', 'Compress or split report attachments']"
+2025-09-01T15:15:00Z,R064,U013,userU013@masked.com,FAILURE,BOUNCE,14885,554 Bounce,"['Bounce detected', 'Attachment too large']","['Mail rejected by server, confirm recipient domain', 'Compress or split report attachments']"
+2025-09-01T15:20:00Z,R065,U005,userU005@masked.com,FAILURE,SMTP_TIMEOUT,14781,421 Timeout,"['SMTP Timeout', 'Attachment too large']","['Check SMTP config / network', 'Compress or split report attachments']"
+2025-09-01T15:25:00Z,R066,U020,userU020@masked.com,SUCCESS,,14327,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T15:35:00Z,R068,U020,userU020@masked.com,FAILURE,SMTP_TIMEOUT,14256,421 Timeout,"['SMTP Timeout', 'Attachment too large']","['Check SMTP config / network', 'Compress or split report attachments']"
+2025-09-01T15:40:00Z,R069,U002,userU002@masked.com,FAILURE,BOUNCE,5938,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-01T15:50:00Z,R071,U016,userU016@masked.com,SUCCESS,,14431,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T15:55:00Z,R072,U017,userU017@masked.com,SUCCESS,,11121,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T16:05:00Z,R074,U015,userU015@masked.com,FAILURE,SMTP_TIMEOUT,845,421 Timeout,['SMTP Timeout'],['Check SMTP config / network']
+2025-09-01T16:15:00Z,R076,U009,userU009@masked.com,FAILURE,INVALID_EMAIL,9902,550 Invalid,['Invalid Email ID'],['Manual investigation required']
+2025-09-01T16:20:00Z,R077,U017,userU017@masked.com,FAILURE,BOUNCE,627,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-01T16:30:00Z,R079,U005,userU005@masked.com,FAILURE,SMTP_TIMEOUT,8776,421 Timeout,['SMTP Timeout'],['Check SMTP config / network']
+2025-09-01T16:35:00Z,R080,U002,userU002@masked.com,FAILURE,INVALID_EMAIL,14325,550 Invalid,"['Invalid Email ID', 'Attachment too large']","['Manual investigation required', 'Compress or split report attachments']"
+2025-09-01T16:50:00Z,R083,U001,userU001@masked.com,SUCCESS,,11085,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T16:55:00Z,R084,U001,userU001@masked.com,FAILURE,INVALID_EMAIL,2207,550 Invalid,['Invalid Email ID'],['Manual investigation required']
+2025-09-01T17:00:00Z,R085,U020,userU020@masked.com,FAILURE,INVALID_EMAIL,10248,550 Invalid,"['Invalid Email ID', 'Attachment too large']","['Manual investigation required', 'Compress or split report attachments']"
+2025-09-01T17:05:00Z,R086,U013,userU013@masked.com,FAILURE,INVALID_EMAIL,821,550 Invalid,['Invalid Email ID'],['Manual investigation required']
+2025-09-01T17:25:00Z,R090,U003,userU003@masked.com,SUCCESS,,10911,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T17:30:00Z,R091,U012,userU012@masked.com,FAILURE,INVALID_EMAIL,12958,550 Invalid,"['Invalid Email ID', 'Attachment too large']","['Manual investigation required', 'Compress or split report attachments']"
+2025-09-01T17:35:00Z,R092,U009,userU009@masked.com,FAILURE,SMTP_TIMEOUT,14682,421 Timeout,"['SMTP Timeout', 'Attachment too large']","['Check SMTP config / network', 'Compress or split report attachments']"
+2025-09-01T17:40:00Z,R093,U011,userU011@masked.com,FAILURE,INVALID_EMAIL,8736,550 Invalid,['Invalid Email ID'],['Manual investigation required']
+2025-09-01T17:45:00Z,R094,U006,userU006@masked.com,FAILURE,INVALID_EMAIL,10526,550 Invalid,"['Invalid Email ID', 'Attachment too large']","['Manual investigation required', 'Compress or split report attachments']"
+2025-09-01T17:55:00Z,R096,U002,userU002@masked.com,FAILURE,SMTP_TIMEOUT,11679,421 Timeout,"['SMTP Timeout', 'Attachment too large']","['Check SMTP config / network', 'Compress or split report attachments']"
+2025-09-01T18:00:00Z,R097,U008,userU008@masked.com,FAILURE,SMTP_TIMEOUT,4953,421 Timeout,['SMTP Timeout'],['Check SMTP config / network']
+2025-09-01T18:05:00Z,R098,U011,userU011@masked.com,FAILURE,SMTP_TIMEOUT,11972,421 Timeout,"['SMTP Timeout', 'Attachment too large']","['Check SMTP config / network', 'Compress or split report attachments']"
+2025-09-01T18:10:00Z,R099,U014,userU014@masked.com,FAILURE,BOUNCE,6744,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-01T18:20:00Z,R101,U015,userU015@masked.com,FAILURE,BOUNCE,7900,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-01T18:25:00Z,R102,U015,userU015@masked.com,SUCCESS,,10357,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T18:30:00Z,R103,U001,userU001@masked.com,FAILURE,INVALID_EMAIL,2034,550 Invalid,['Invalid Email ID'],['Manual investigation required']
+2025-09-01T18:35:00Z,R104,U019,userU019@masked.com,FAILURE,INVALID_EMAIL,7292,550 Invalid,['Invalid Email ID'],['Manual investigation required']
+2025-09-01T18:40:00Z,R105,U006,userU006@masked.com,FAILURE,BOUNCE,4088,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-01T18:45:00Z,R106,U018,userU018@masked.com,FAILURE,BOUNCE,2213,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-01T18:55:00Z,R108,U002,userU002@masked.com,FAILURE,INVALID_EMAIL,3891,550 Invalid,['Invalid Email ID'],['Manual investigation required']
+2025-09-01T19:05:00Z,R110,U008,userU008@masked.com,FAILURE,INVALID_EMAIL,13179,550 Invalid,"['Invalid Email ID', 'Attachment too large']","['Manual investigation required', 'Compress or split report attachments']"
+2025-09-01T19:10:00Z,R111,U020,userU020@masked.com,FAILURE,INVALID_EMAIL,13359,550 Invalid,"['Invalid Email ID', 'Attachment too large']","['Manual investigation required', 'Compress or split report attachments']"
+2025-09-01T19:15:00Z,R112,U020,userU020@masked.com,SUCCESS,,13284,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T19:30:00Z,R115,U011,userU011@masked.com,SUCCESS,,14518,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T19:35:00Z,R116,U017,userU017@masked.com,SUCCESS,,10558,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T19:40:00Z,R117,U015,userU015@masked.com,SUCCESS,,11395,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T19:45:00Z,R118,U008,userU008@masked.com,FAILURE,BOUNCE,11142,554 Bounce,"['Bounce detected', 'Attachment too large']","['Mail rejected by server, confirm recipient domain', 'Compress or split report attachments']"
+2025-09-01T19:50:00Z,R119,U013,userU013@masked.com,FAILURE,BOUNCE,9687,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-01T19:55:00Z,R120,U019,userU019@masked.com,FAILURE,INVALID_EMAIL,6324,550 Invalid,['Invalid Email ID'],['Manual investigation required']
+2025-09-01T20:00:00Z,R121,U005,userU005@masked.com,FAILURE,INVALID_EMAIL,2085,550 Invalid,['Invalid Email ID'],['Manual investigation required']
+2025-09-01T20:05:00Z,R122,U012,userU012@masked.com,SUCCESS,,12331,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T20:20:00Z,R125,U006,userU006@masked.com,FAILURE,BOUNCE,11906,554 Bounce,"['Bounce detected', 'Attachment too large']","['Mail rejected by server, confirm recipient domain', 'Compress or split report attachments']"
+2025-09-01T20:25:00Z,R126,U020,userU020@masked.com,FAILURE,INVALID_EMAIL,743,550 Invalid,['Invalid Email ID'],['Manual investigation required']
+2025-09-01T20:30:00Z,R127,U005,userU005@masked.com,FAILURE,INVALID_EMAIL,14979,550 Invalid,"['Invalid Email ID', 'Attachment too large']","['Manual investigation required', 'Compress or split report attachments']"
+2025-09-01T20:35:00Z,R128,U019,userU019@masked.com,SUCCESS,,14544,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T20:40:00Z,R129,U004,userU004@masked.com,SUCCESS,,11527,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T20:45:00Z,R130,U015,userU015@masked.com,FAILURE,INVALID_EMAIL,5944,550 Invalid,['Invalid Email ID'],['Manual investigation required']
+2025-09-01T20:55:00Z,R132,U012,userU012@masked.com,FAILURE,SMTP_TIMEOUT,5300,421 Timeout,['SMTP Timeout'],['Check SMTP config / network']
+2025-09-01T21:00:00Z,R133,U008,userU008@masked.com,SUCCESS,,10407,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T21:05:00Z,R134,U005,userU005@masked.com,FAILURE,INVALID_EMAIL,12573,550 Invalid,"['Invalid Email ID', 'Attachment too large']","['Manual investigation required', 'Compress or split report attachments']"
+2025-09-01T21:10:00Z,R135,U005,userU005@masked.com,FAILURE,SMTP_TIMEOUT,3483,421 Timeout,['SMTP Timeout'],['Check SMTP config / network']
+2025-09-01T21:15:00Z,R136,U012,userU012@masked.com,FAILURE,INVALID_EMAIL,5483,550 Invalid,['Invalid Email ID'],['Manual investigation required']
+2025-09-01T21:25:00Z,R138,U010,userU010@masked.com,SUCCESS,,10954,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T21:35:00Z,R140,U013,userU013@masked.com,SUCCESS,,11725,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T21:40:00Z,R141,U003,userU003@masked.com,SUCCESS,,14854,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T21:45:00Z,R142,U002,userU002@masked.com,FAILURE,BOUNCE,3396,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-01T21:50:00Z,R143,U013,userU013@masked.com,FAILURE,BOUNCE,4661,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-01T22:00:00Z,R145,U017,userU017@masked.com,FAILURE,SMTP_TIMEOUT,10954,421 Timeout,"['SMTP Timeout', 'Attachment too large']","['Check SMTP config / network', 'Compress or split report attachments']"
+2025-09-01T22:10:00Z,R147,U019,userU019@masked.com,FAILURE,BOUNCE,4658,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-01T22:15:00Z,R148,U006,userU006@masked.com,FAILURE,BOUNCE,12343,554 Bounce,"['Bounce detected', 'Attachment too large']","['Mail rejected by server, confirm recipient domain', 'Compress or split report attachments']"
+2025-09-01T22:20:00Z,R149,U019,userU019@masked.com,SUCCESS,,11948,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T22:25:00Z,R150,U011,userU011@masked.com,FAILURE,BOUNCE,14852,554 Bounce,"['Bounce detected', 'Attachment too large']","['Mail rejected by server, confirm recipient domain', 'Compress or split report attachments']"
+2025-09-01T22:30:00Z,R151,U004,userU004@masked.com,FAILURE,BOUNCE,2033,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-01T22:35:00Z,R152,U018,userU018@masked.com,SUCCESS,,11963,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T22:45:00Z,R154,U003,userU003@masked.com,FAILURE,BOUNCE,8227,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-01T22:50:00Z,R155,U016,userU016@masked.com,FAILURE,BOUNCE,8648,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-01T22:55:00Z,R156,U002,userU002@masked.com,FAILURE,SMTP_TIMEOUT,11159,421 Timeout,"['SMTP Timeout', 'Attachment too large']","['Check SMTP config / network', 'Compress or split report attachments']"
+2025-09-01T23:00:00Z,R157,U008,userU008@masked.com,SUCCESS,,12168,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T23:15:00Z,R160,U010,userU010@masked.com,FAILURE,SMTP_TIMEOUT,11484,421 Timeout,"['SMTP Timeout', 'Attachment too large']","['Check SMTP config / network', 'Compress or split report attachments']"
+2025-09-01T23:20:00Z,R161,U014,userU014@masked.com,FAILURE,BOUNCE,5170,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-01T23:25:00Z,R162,U018,userU018@masked.com,SUCCESS,,10542,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T23:30:00Z,R163,U003,userU003@masked.com,FAILURE,BOUNCE,11861,554 Bounce,"['Bounce detected', 'Attachment too large']","['Mail rejected by server, confirm recipient domain', 'Compress or split report attachments']"
+2025-09-01T23:40:00Z,R165,U008,userU008@masked.com,SUCCESS,,12440,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-01T23:45:00Z,R166,U005,userU005@masked.com,FAILURE,BOUNCE,13799,554 Bounce,"['Bounce detected', 'Attachment too large']","['Mail rejected by server, confirm recipient domain', 'Compress or split report attachments']"
+2025-09-01T23:55:00Z,R168,U010,userU010@masked.com,FAILURE,INVALID_EMAIL,1566,550 Invalid,['Invalid Email ID'],['Manual investigation required']
+2025-09-02T00:05:00Z,R170,U014,userU014@masked.com,SUCCESS,,11001,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-02T00:20:00Z,R173,U018,userU018@masked.com,FAILURE,SMTP_TIMEOUT,1690,421 Timeout,['SMTP Timeout'],['Check SMTP config / network']
+2025-09-02T00:30:00Z,R175,U015,userU015@masked.com,SUCCESS,,11000,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-02T00:35:00Z,R176,U003,userU003@masked.com,FAILURE,SMTP_TIMEOUT,3353,421 Timeout,['SMTP Timeout'],['Check SMTP config / network']
+2025-09-02T00:40:00Z,R177,U013,userU013@masked.com,FAILURE,INVALID_EMAIL,5653,550 Invalid,['Invalid Email ID'],['Manual investigation required']
+2025-09-02T00:50:00Z,R179,U006,userU006@masked.com,SUCCESS,,13977,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-02T00:55:00Z,R180,U005,userU005@masked.com,FAILURE,SMTP_TIMEOUT,8045,421 Timeout,['SMTP Timeout'],['Check SMTP config / network']
+2025-09-02T01:00:00Z,R181,U009,userU009@masked.com,FAILURE,BOUNCE,9268,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-02T01:10:00Z,R183,U011,userU011@masked.com,FAILURE,BOUNCE,4104,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-02T01:20:00Z,R185,U006,userU006@masked.com,FAILURE,BOUNCE,13221,554 Bounce,"['Bounce detected', 'Attachment too large']","['Mail rejected by server, confirm recipient domain', 'Compress or split report attachments']"
+2025-09-02T01:25:00Z,R186,U002,userU002@masked.com,FAILURE,BOUNCE,7205,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-02T01:30:00Z,R187,U016,userU016@masked.com,SUCCESS,,12032,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-02T01:40:00Z,R189,U003,userU003@masked.com,SUCCESS,,10890,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-02T01:45:00Z,R190,U014,userU014@masked.com,SUCCESS,,14501,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-02T01:50:00Z,R191,U012,userU012@masked.com,SUCCESS,,12707,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-02T01:55:00Z,R192,U014,userU014@masked.com,SUCCESS,,11730,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-02T02:00:00Z,R193,U019,userU019@masked.com,FAILURE,SMTP_TIMEOUT,1558,421 Timeout,['SMTP Timeout'],['Check SMTP config / network']
+2025-09-02T02:05:00Z,R194,U020,userU020@masked.com,FAILURE,BOUNCE,1694,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-02T02:15:00Z,R196,U007,userU007@masked.com,FAILURE,BOUNCE,4459,554 Bounce,['Bounce detected'],"['Mail rejected by server, confirm recipient domain']"
+2025-09-02T02:20:00Z,R197,U005,userU005@masked.com,FAILURE,SMTP_TIMEOUT,7657,421 Timeout,['SMTP Timeout'],['Check SMTP config / network']
+2025-09-02T02:30:00Z,R199,U014,userU014@masked.com,SUCCESS,,13288,250 OK,['Attachment too large'],['Compress or split report attachments']
+2025-09-02T02:35:00Z,R200,U009,userU009@masked.com,FAILURE,BOUNCE,10940,554 Bounce,"['Bounce detected', 'Attachment too large']","['Mail rejected by server, confirm recipient domain', 'Compress or split report attachments']"
